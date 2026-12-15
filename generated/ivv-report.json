@@ -1,0 +1,67 @@
+{
+  "archive": "AppliedHodgeVol2",
+  "edition": "v2.0-Lean-Quad-Final",
+  "preprint_doi": "10.5281/zenodo.25195497",
+  "software_doi": "10.5281/zenodo.25234955",
+  "gates": {
+    "IVV-APPHODGE-V2-01": {
+      "status": "PASS",
+      "max_fd": 6.2246656717945825e-09,
+      "dth_naive": 6.248938002492393,
+      "dth_hyb": 0.03141575187504575,
+      "ep_f64": 1.3534820827118578e-14,
+      "ep_d106": 2.4446052663144497e-31,
+      "casimir_d106": 9.860761315262648e-31,
+      "ep_gain_dec": 16.743243767979557
+    },
+    "IVV-APPHODGE-V2-02": {
+      "status": "PASS",
+      "total_edges": 2550,
+      "k3_gb_d106": 5.265646542350254e-29,
+      "pines_evals": 35840,
+      "pines_ode_f64": 2.508335214624306e-13,
+      "pines_ode_d106": 5.190503533552422e-30,
+      "pines_gain_dec": 16.684176084239525,
+      "pines_max_re": 2.0582910278560495e-14,
+      "pines_max_eb": 1.896900182587279e-16,
+      "polar_q_pairs": 91
+    },
+    "IVV-APPHODGE-V2-03": {
+      "status": "PASS",
+      "filtration_betti": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          1,
+          5,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "k3_h1_torsion": [
+        2
+      ],
+      "k3_uct_h2_torsion": [
+        2
+      ]
+    },
+    "IVV-APPHODGE-V2-04": {
+      "status": "PASS",
+      "planar_area": "37/2",
+      "planar_flux": "111/2",
+      "morton_vectors": 12
+    }
+  }
+}
